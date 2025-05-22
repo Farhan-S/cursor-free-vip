@@ -36,7 +36,6 @@ install_requirements.bat
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -51,3 +50,5 @@ Thumbs.db
 
 # Mac
 run_venv.mac.command
+config.bat
+node_modules
