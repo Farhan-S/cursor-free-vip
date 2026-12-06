@@ -1,7 +1,5 @@
 # main.py
 # This script allows the user to choose which script to run.
-import utils.http_session
-import utils.transport
 import utils.session
 import os
 import sys

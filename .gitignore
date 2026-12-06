@@ -7,7 +7,6 @@ reset_machine.py
 Run_Venv.bat
 token_monitor.py
 get_mac.py
-.gitignore
 build.bat
 build.mac.command
 build.py
@@ -50,5 +49,5 @@ Thumbs.db
 
 # Mac
 run_venv.mac.command
-config.bat
 node_modules
+config.bat
