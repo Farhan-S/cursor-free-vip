@@ -1,6 +1,5 @@
 # main.py
 # This script allows the user to choose which script to run.
-import utils.session
 import os
 import sys
 import json
